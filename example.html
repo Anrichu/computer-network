@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Styling Example</title>
+    <style type="text/css">
+        /* Headline style */
+        .headline {
+            color: red;
+            font-size: 22px;
+            font-family: Arial, sans-serif;
+            text-decoration: underline;
+        }
+
+        /* Cursor styles */
+        .xlink {
+            cursor: crosshair;
+        }
+        .hlink {
+            cursor: help;
+        }
+
+        /* Page background */
+        body {
+            background-image: url('one.jpg');
+            background-repeat: no-repeat;   /* don’t tile */
+            background-size: cover;         /* stretch to fill screen */
+            background-attachment: fixed;   /* stay fixed on scroll */
+            font-family: Verdana, sans-serif;
+            margin: 20px;
+        }
+
+        /* Element background */
+        .box {
+            background-image: url('two.png');
+            background-repeat: no-repeat;   /* show once */
+            background-size: cover;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            color: white;
+        }
+
+        /* Link styles */
+        a:link {
+            text-decoration: none;
+            color: blue;
+        }
+        a:visited {
+            text-decoration: none;
+            color: purple;
+        }
+        a:active {
+            text-decoration: none;
+            color: green;
+        }
+        a:hover {
+            text-decoration: underline;
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2 class="headline">This is Headline Style Bold</h2>
+
+    <p class="box">
+        This box has a background image applied only to this element.  
+        CSS makes webpages more attractive and readable!
+    </p>
+
+    <p>
+        <b>
+        <a href="index.html" class="xlink">CROSS LINK</a><br>
+        <a href="cart.html" class="hlink">HELP LINK</a>
+        </b>
+    </p>
+
+    <p>
+        Check out these styled links:  
+        <a href="right.html">Example Link</a>
+    </p>
+</body>
+</html>
